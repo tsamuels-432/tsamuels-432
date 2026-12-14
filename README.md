@@ -10,7 +10,7 @@ Tinkering, mostly:
 - **Protocol reading.** Working through IKEv2 and its post-quantum extensions slowly enough to find out what I don't understand.
 - **Hardware.** A voice assistant I can stand talking to, Alexa-link but actually 'does the thing'...low power, fun even.
 
-I'm a security practitioner, not a software developer. Agents wrote most of the code in my repos. I read all of it. 
+I'm a security practitioner, not a software developer. Agents wrote most of the code in my repos. I haven't read every line, and I'd guess most people working this way haven't either. My rough estimate is that I've read the parts that matter, and I hold that loosely. What I own is the intent, the architecture, and the call on whether it's right.
 
 ### Next
 
