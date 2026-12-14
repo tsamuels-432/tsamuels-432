@@ -8,9 +8,9 @@ Tinkering, mostly:
 
 - **Agent observability.** Running agents on hard problems, reading the traces, and writing down what they did, what it cost, and whether it was right. Notes at [longdwell.ing](https://longdwell.ing).
 - **Protocol reading.** Working through IKEv2 and its post-quantum extensions slowly enough to find out what I don't understand.
-- **Hardware.** A voice assistant I can stand talking to, and a LoRa mesh repeater. Both low power, almost for sport.
+- **Hardware.** A voice assistant I can stand talking to, Alexa-link but actually 'does the thing'...low power, fun even.
 
-I'm a practitioner, not a software developer. Agents wrote most of the code in my repos. I read all of it.
+I'm a security practitioner, not a software developer. Agents wrote most of the code in my repos. I read all of it. 
 
 ### Next
 
